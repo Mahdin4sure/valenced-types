@@ -1,5 +1,5 @@
 declare namespace proxy_d_exports {
-  export { DestructureOptions, DestructureResult, ProxifyOptions, destructure, isProxified, proxify, unproxify };
+  export { DestructureOptions, DestructureResult, ProxifyOptions, destructure, isProxified, proxify, unproxify, withResolvedReads };
 }
 /**
  * Returns whether the object is a proxified value.
@@ -78,6 +78,20 @@ declare function proxify<T>(signal: () => T, options?: ProxifyOptions): T;
  * ```
  */
 declare function unproxify<T extends object>(proxified: T): T;
+/**
+ * Copies an object, with each mapped key read after its paired proxified value resolves.
+ *
+ * @param target The object to copy.
+ * @param pairs Map of key to the key of the proxified value it depends on.
+ * @returns A copy with live getters for every key.
+ *
+ * @example
+ * ```ts
+ * const facade = withResolvedReads(Actions, { AlertModuleId: 'Alert' })
+ * facade.AlertModuleId // Runs the signal of `Actions.Alert` first
+ * ```
+ */
+declare function withResolvedReads<T extends object>(target: T, pairs: { [K in keyof T]?: keyof T; }): T;
 type DestructureOptions<T extends object> = { [K in keyof T]?: ProxifyOptions; };
 type DestructureResult<T extends object> = { [K in keyof T]: T[K]; };
 /**
@@ -110,4 +124,4 @@ type DestructureResult<T extends object> = { [K in keyof T]: T[K]; };
  */
 declare function destructure<T extends object, O extends DestructureOptions<T>>(proxified: T, options?: O): DestructureResult<T>;
 //#endregion
-export { isProxified as a, unproxify as c, destructure as i, DestructureResult as n, proxify as o, ProxifyOptions as r, proxy_d_exports as s, DestructureOptions as t };
+export { isProxified as a, unproxify as c, destructure as i, withResolvedReads as l, DestructureResult as n, proxify as o, ProxifyOptions as r, proxy_d_exports as s, DestructureOptions as t };

@@ -1,4 +1,4 @@
-import { I as Filter, V as FilterResult, c as If, f as Not, n as Metro, t as MaybeDefaultExportMatched } from "./types-DEG71kQs.js";
+import { c as If, f as Not, it as Filter, lt as FilterResult, n as Metro, t as MaybeDefaultExportMatched } from "./types-B4H18PPh.js";
 declare namespace _internal_d_exports {
   export { FilterResultFlag, FilterResultFlagToHumanReadable, FilterResultFlags, RunFilterOptions, RunFilterReturnExportsOptions, exportsFromFilterResultFlag, noDefaultExportsCache, runFilter };
 }
@@ -26,9 +26,23 @@ type RunFilterReturnExportsOptions<ReturnNamespace extends boolean = boolean> = 
    * Whether to return the whole module with all exports instead of just the default export **if the default export matches**.
    *
    * @default false
+   * @deprecated Wrap the filter with {@link withDefaultExport} instead, so the result is typed as the namespace:
+   *
+   * ```ts
+   * withDefaultExport(filter)
+   * ```
+   *
+   * If the filter can match either the namespace or the `default` export:
+   *
+   * ```ts
+   * filter.or(withDefaultExport(filter))
+   * // or
+   * anyOf(filter, withDefaultExport(filter))
+   * ```
    */
   returnNamespace: true;
 }, {
+  /** @deprecated Wrap the filter with {@link withDefaultExport} instead. */
   returnNamespace?: false;
 }>;
 declare const FilterResultFlags: {

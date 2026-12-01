@@ -1,4 +1,4 @@
-import { n as Metro } from "./types-DEG71kQs.js";
+import { n as Metro } from "./types-B4H18PPh.js";
 //#region lib/react/src/index.d.ts
 declare let ReactModuleId: Metro.ModuleID;
 declare let ReactNativeModuleId: Metro.ModuleID;

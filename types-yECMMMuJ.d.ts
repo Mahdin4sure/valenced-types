@@ -1,20 +1,20 @@
-import { I as Filter, i as AnyFunction, n as Metro, r as ValencedMetro } from "./types-DEG71kQs.js";
-import { o as ModuleFirstRequiredCallback, s as ModuleInitializedCallback } from "./utils-Dykmqfmu.js";
-import { n as RunApplicationCallback } from "./types-DF_Zi2C5.js";
-import { i as CustomAsset, r as AssetOverride, t as Asset } from "./types-wMXAdSQk.js";
-import { t as AssetRegisteredCallback } from "./index-BvT9yWwI.js";
-import { n as _internal_d_exports$6 } from "./_internal-Dpk0X74L.js";
-import { r as flux_d_exports } from "./app-start-performance-BbStgG4z.js";
-import { r as import_tracker_d_exports } from "./import-tracker-BPyfV8Y8.js";
-import { v as FilterResultFlag, y as _internal_d_exports$7 } from "./index-B_DvXH2r.js";
-import { t as _internal_d_exports$8 } from "./_internal-BotBubl9.js";
+import { i as AnyFunction, it as Filter, n as Metro, r as ValencedMetro } from "./types-B4H18PPh.js";
 import { i as Callable, l as InsteadHook, n as AfterHook, o as FiniteDomain, r as BeforeHook, t as AbstractNewable, y as UnknownFunction } from "./types-B-daZwj8.js";
-import { i as PluginApiDecorator } from "./types-54m3mYr5.js";
-import { i as InsteadJSXCallback, r as BeforeJSXCallback, t as AfterJSXCallback } from "./index-OrcA6ApY.js";
-import { It as index_d_exports, J as external_plugins_d_exports, St as PluginSystemErrorPayload, lt as AnyPlugin, pt as InternalPluginMeta, t as index_d_exports$1 } from "./index-CL1DF-cO.js";
-import { C as repositories_d_exports } from "./repositories-B0ByhbTd.js";
+import { o as ModuleFirstRequiredCallback, s as ModuleInitializedCallback } from "./utils-DKo3Sj9H.js";
+import { n as RunApplicationCallback } from "./types-DF_Zi2C5.js";
+import { i as CustomAsset, r as AssetOverride, t as Asset } from "./types-l-EGBpOn.js";
+import { t as AssetRegisteredCallback } from "./index-DuMrQzEE.js";
+import { n as _internal_d_exports$6 } from "./_internal-Dpk0X74L.js";
+import { r as flux_d_exports } from "./app-start-performance-DEVskuyO.js";
+import { r as import_tracker_d_exports } from "./import-tracker-XsO9tG0c.js";
+import { v as FilterResultFlag, y as _internal_d_exports$7 } from "./index-C3JKoLfa.js";
+import { t as _internal_d_exports$8 } from "./_internal-UbzV66N7.js";
+import { i as PluginApiDecorator } from "./types-Dkvlsdco.js";
+import { i as InsteadJSXCallback, r as BeforeJSXCallback, t as AfterJSXCallback } from "./index-BJBSAv0_.js";
+import { It as index_d_exports, J as external_plugins_d_exports, St as PluginSystemErrorPayload, lt as AnyPlugin, pt as InternalPluginMeta, t as index_d_exports$1 } from "./index-DqIU_QmY.js";
+import { C as repositories_d_exports } from "./repositories-BhC_yc2J.js";
 declare namespace _internal_d_exports$5 {
-  export { FunctionProxyState, HookNode, InsteadHookNode, PatchedFunctionProxyState, createPatchedFunctionProxy, patchedFunctionProxyHandler, patchedFunctionProxyStates, unproxy };
+  export { FunctionProxyState, HookNode, InsteadHookNode, PatchedFunctionProxyState, createPatchedFunctionProxy, createProxyTarget, patchedFunctionProxyHandler, patchedFunctionProxyStates, unproxy };
 }
 interface FunctionProxyState<T extends UnknownFunction = UnknownFunction> {
   readonly proxy: T;
@@ -66,6 +66,8 @@ interface PatchedFunctionProxyStateMap extends WeakMap<UnknownFunction, any> {
 }
 /** proxy -> state */
 declare const patchedFunctionProxyStates: PatchedFunctionProxyStateMap;
+/** Creates a proxy target matching the `prototype` slot of `target`, as proxy invariants require. */
+declare function createProxyTarget(target: UnknownFunction): any;
 declare function createPatchedFunctionProxy<Key extends PropertyKey, Value extends UnknownFunction>(target: Value, parent: Record<Key, Value>, key: FiniteDomain<Key>, before: HookNode<BeforeHook<Value>> | undefined, instead: InsteadHookNode<Value> | undefined, after: HookNode<AfterHook<Value>> | undefined): PatchedFunctionProxyState<Key, Value>;
 declare function unproxy(state: PatchedFunctionProxyState): void;
 declare namespace helpers_d_exports {
@@ -76,7 +78,6 @@ declare const ModuleFlags: {
   Initialized: number;
   Initializing: number;
   HasError: number;
-  HasImportedDefault: number;
   HasImportedAll: number;
 };
 interface ModuleDescription {
@@ -215,12 +216,11 @@ declare const mModuleIdToSegmentId: Map<number, number>;
  */
 declare function loadModuleFromSegment(moduleId: Metro.ModuleID): ValencedMetro.ModuleDefinition | undefined;
 declare namespace runtime_d_exports {
-  export { HasError, HasImportedAll, HasImportedDefault, Initialized, Initializing, global, mErrorChain, metroImportAll, metroImportDefault, metroRequire };
+  export { HasError, HasImportedAll, Initialized, Initializing, global, mErrorChain, metroImportAll, metroImportDefault, metroRequire };
 }
 declare const mErrorChain: [Metro.ModuleID, unknown][];
 declare const Initialized: number;
 declare const HasError: number;
-declare const HasImportedDefault: number;
 declare const HasImportedAll: number;
 declare const Initializing: number;
 declare const global: typeof globalThis;

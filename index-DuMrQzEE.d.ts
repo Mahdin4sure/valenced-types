@@ -1,6 +1,6 @@
-import { n as Metro } from "./types-DEG71kQs.js";
+import { n as Metro } from "./types-B4H18PPh.js";
 import { t as ReactNative } from "./types-DF_Zi2C5.js";
-import { a as PackagerAsset, i as CustomAsset, n as AssetId, o as RegisterableAsset, r as AssetOverride, t as Asset } from "./types-wMXAdSQk.js";
+import { a as PackagerAsset, i as CustomAsset, n as AssetId, o as RegisterableAsset, r as AssetOverride, t as Asset } from "./types-l-EGBpOn.js";
 //#region lib/assets/src/preinit.d.ts
 /**
  * If you need to use this ID during `preInit`, unproxify {@link AssetsRegistry} first.
