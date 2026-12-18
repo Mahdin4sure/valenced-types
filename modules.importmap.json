@@ -57,6 +57,7 @@
     "@valenced/utils/callback": "valenced.utils.callback",
     "@valenced/utils/discord": "valenced.utils.discord",
     "@valenced/utils/error": "valenced.utils.error",
+    "@valenced/utils/modules/lazy": "valenced.utils.modules.lazy",
     "@valenced/utils/object": "valenced.utils.object",
     "@valenced/utils/promise": "valenced.utils.promise",
     "@valenced/utils/proxy": "valenced.utils.proxy",

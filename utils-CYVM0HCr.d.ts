@@ -1,4 +1,4 @@
-import { G as DiscordModules } from "./types-DEG71kQs.js";
+import { y as DiscordModules } from "./types-DbVLi7hN.js";
 declare namespace utils_d_exports {
   export { TypedEventEmitter };
 }

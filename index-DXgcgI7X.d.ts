@@ -1,6 +1,6 @@
-import { G as DiscordModules } from "./types-DEG71kQs.js";
-import { S as PluginContributorInput, a as PluginApiExtensionsOptions, b as UnscopedPreInitPluginApi, f as PluginManifest, g as PluginVersion, m as PluginOptionsFactory, n as Plugin, p as PluginOptions, s as PluginCleanup, v as UnscopedInitPluginApi, y as UnscopedPluginApi } from "./types-54m3mYr5.js";
-import { i as MethodResult, n as MethodArgs, r as MethodName } from "./index-Cy23VD1B.js";
+import { y as DiscordModules } from "./types-DbVLi7hN.js";
+import { S as PluginContributorInput, a as PluginApiExtensionsOptions, b as UnscopedPreInitPluginApi, f as PluginManifest, g as PluginVersion, m as PluginOptionsFactory, n as Plugin, p as PluginOptions, s as PluginCleanup, v as UnscopedInitPluginApi, y as UnscopedPluginApi } from "./types-BBgcYR29.js";
+import { i as MethodResult, n as MethodArgs, r as MethodName } from "./index-DR-Xl77Z.js";
 declare namespace index_d_exports$1 {
   export { guardIndexInitialized, pUnscopedApi, spreadDescriptors };
 }

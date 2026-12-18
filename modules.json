@@ -53,6 +53,7 @@
     "utils/callback",
     "utils/discord",
     "utils/error",
+    "utils/modules/lazy",
     "utils/object",
     "utils/promise",
     "utils/proxy",

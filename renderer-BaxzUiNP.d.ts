@@ -1,4 +1,4 @@
-import { G as DiscordModules } from "./types-DEG71kQs.js";
+import { y as DiscordModules } from "./types-DbVLi7hN.js";
 declare namespace renderer_d_exports {
   export { SettingListRenderer };
 }

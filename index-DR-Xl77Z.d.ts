@@ -1,4 +1,4 @@
-import { i as AnyFunction } from "./types-DEG71kQs.js";
+import { i as AnyFunction } from "./types-DbVLi7hN.js";
 declare namespace index_d_exports {
   export { BridgeInfo, MethodArgs, MethodName, MethodResult, NativeMethods, callNativeMethod, callNativeMethodSync, getBridgeInfo, getNativeModule, registerJSMethod };
 }

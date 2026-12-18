@@ -1,4 +1,4 @@
-import { G as DiscordModules, dt as noop } from "./types-DEG71kQs.js";
+import { bt as noop, y as DiscordModules } from "./types-DbVLi7hN.js";
 declare namespace index_d_exports {
   export { SettingsItem, SettingsModulesLoadedSubscription, SettingsSection, addSettingsItemToSection, isSettingsModulesLoaded, onSettingsModulesLoaded, refreshSettings, registerSettingsItem, registerSettingsItems, registerSettingsSection };
 }

@@ -53,6 +53,7 @@
 /// <reference path="./lib/utils/callback.d.ts" />
 /// <reference path="./lib/utils/discord.d.ts" />
 /// <reference path="./lib/utils/error.d.ts" />
+/// <reference path="./lib/utils/modules/lazy.d.ts" />
 /// <reference path="./lib/utils/object.d.ts" />
 /// <reference path="./lib/utils/promise.d.ts" />
 /// <reference path="./lib/utils/proxy.d.ts" />
@@ -278,6 +279,10 @@ declare module '@valenced/utils/discord' {
 
 declare module '@valenced/utils/error' {
     export * from '#lib/utils/error'
+}
+
+declare module '@valenced/utils/modules/lazy' {
+    export * from '#lib/utils/modules/lazy'
 }
 
 declare module '@valenced/utils/object' {
