@@ -1,5 +1,5 @@
-import { y as DiscordModules } from "./types-DbVLi7hN.js";
-import { _t as PluginSource } from "./index-DXgcgI7X.js";
+import { y as DiscordModules } from "./types-DL9gR4rW.js";
+import { _t as PluginSource } from "./index-LXplswjU.js";
 declare namespace repositories_d_exports {
   export { DownloadProgressEvent, InstallPlan, InstallPlanAction, PlanOptions, PlanTarget, PluginUpdate, Repo, RepoConfigEntry, RepoPluginListing, RepoStateEvent, ResolveIssue, VersionCandidate, breakingIssuesOf, installFromRepo, listRepoPlugins, listRepos, listUpdates, planInstall, refreshAllRepos, refreshRepo, registerRepositoryEvents, repoEvents, selectSafeUpdates, setPluginHeld, setRepos, updateAllPlugins, updatePlugins };
 }

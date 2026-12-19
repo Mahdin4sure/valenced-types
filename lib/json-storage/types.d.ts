@@ -1,4 +1,4 @@
-import { a as AnyObject } from "../../types-DbVLi7hN.js";
+import { a as AnyObject } from "../../types-DL9gR4rW.js";
 import { JsonStorage, JsonStorageOptions } from "../json-storage.js";
 //#region lib/json-storage/src/types.d.ts
 declare module '@valenced/plugins/types' {
