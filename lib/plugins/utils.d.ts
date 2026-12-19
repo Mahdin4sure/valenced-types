@@ -1,2 +1,2 @@
-import { C as PluginContributorLink, D as parsePluginContributor, E as getPluginContributorName, S as PluginContributorInput, T as formatVersion, w as formatPluginContributor, x as PluginContributor } from "../../types-CRXigA1s.js";
+import { C as PluginContributorLink, D as parsePluginContributor, E as getPluginContributorName, S as PluginContributorInput, T as formatVersion, w as formatPluginContributor, x as PluginContributor } from "../../types-7FIln2jD.js";
 export { PluginContributor, PluginContributorInput, PluginContributorLink, formatPluginContributor, formatVersion, getPluginContributorName, parsePluginContributor };

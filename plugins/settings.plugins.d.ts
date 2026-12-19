@@ -1,4 +1,4 @@
-import { n as AssetId } from "../types-Bm3LJpPZ.js";
+import { n as AssetId } from "../types-TDSXTbNY.js";
 import { FunctionComponent } from "react";
 import { ImageStyle, StyleProp } from "react-native";
 //#region src/plugins/start/settings.plugins/api.d.ts

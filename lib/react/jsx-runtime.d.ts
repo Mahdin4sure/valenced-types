@@ -1,2 +1,2 @@
-import { a as afterJSX, c as insteadJSX, i as InsteadJSXCallback, n as AnyJSXFactoryFunction, o as beforeJSX, r as BeforeJSXCallback, t as AfterJSXCallback } from "../../index-CEXq565G.js";
+import { a as afterJSX, c as insteadJSX, i as InsteadJSXCallback, n as AnyJSXFactoryFunction, o as beforeJSX, r as BeforeJSXCallback, t as AfterJSXCallback } from "../../index-D4939sn0.js";
 export { AfterJSXCallback, AnyJSXFactoryFunction, BeforeJSXCallback, InsteadJSXCallback, afterJSX, beforeJSX, insteadJSX };

@@ -1,4 +1,4 @@
-import { n as ReactJSXRuntime } from "./index-D5yPN_GB.js";
+import { n as ReactJSXRuntime } from "./index-D8KzVu99.js";
 import { ElementType, JSX, Key, ReactElement } from "react";
 declare namespace index_d_exports {
   export { AfterJSXCallback, AnyJSXFactoryFunction, BeforeJSXCallback, InsteadJSXCallback, afterJSX, beforeJSX, insteadJSX };

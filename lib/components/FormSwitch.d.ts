@@ -1,4 +1,4 @@
-import { y as DiscordModules } from "../../types-DL9gR4rW.js";
+import { y as DiscordModules } from "../../types-BuhT9ny6.js";
 //#region lib/components/src/FormSwitch.d.ts
 /**
  * A switch component that is styled to match Discord's configuration

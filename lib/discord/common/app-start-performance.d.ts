@@ -1,2 +1,2 @@
-import { n as AppStartPerformance } from "../../../app-start-performance-DzQA8CeS.js";
+import { n as AppStartPerformance } from "../../../app-start-performance-BXZ3PYKj.js";
 export { AppStartPerformance };

@@ -1,6 +1,6 @@
 {
   "name": "@valenced/types",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "types": "index.d.ts",
   "files": [
     "modules.importmap.json",
