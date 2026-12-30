@@ -1,4 +1,4 @@
-import { y as DiscordModules } from "./types-DbVLi7hN.js";
+import { y as DiscordModules } from "./types-BuhT9ny6.js";
 declare namespace design_d_exports {
   export { Design, FormRadio, FormSwitch };
 }

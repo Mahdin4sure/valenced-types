@@ -1,4 +1,4 @@
-import { y as DiscordModules } from "./types-DbVLi7hN.js";
+import { y as DiscordModules } from "./types-BuhT9ny6.js";
 //#region lib/discord/src/flux/dispatcher.d.ts
 type FluxEventDispatchPatch<T extends object = object> = (payload: DiscordModules.Flux.DispatcherPayload & T) => (DiscordModules.Flux.DispatcherPayload & T) | undefined | void;
 /**

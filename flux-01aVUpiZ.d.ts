@@ -1,4 +1,4 @@
-import { y as DiscordModules } from "./types-DbVLi7hN.js";
+import { y as DiscordModules } from "./types-BuhT9ny6.js";
 declare namespace flux_d_exports {
   export { Dispatcher, DispatcherModuleId };
 }

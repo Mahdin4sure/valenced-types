@@ -1,2 +1,2 @@
-import { n as DispatcherModuleId, t as Dispatcher } from "../../../flux-D-1ZxqO8.js";
+import { n as DispatcherModuleId, t as Dispatcher } from "../../../flux-01aVUpiZ.js";
 export { Dispatcher, DispatcherModuleId };

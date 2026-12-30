@@ -1189,12 +1189,15 @@ declare namespace DiscordModules {
     type IntlLink = FC<IntlLinkProps>;
     interface SliderProps {
       step: number;
+      defaultValue?: number;
       value: number;
-      minimumValue: number;
-      maximumValue: number;
-      onValueChange: (value: number) => void;
-      onSlidingStart?: () => void;
-      onSlidingComplete?: (value: number) => void;
+      minValue: number;
+      maxValue: number;
+      formatValue?: (value: number) => string;
+      onChange: (value: number) => void;
+      onChangeEnd?: (value: number) => void;
+      accessibilityHint?: string;
+      accessibilityLabel?: string;
       startIcon?: ReactNode;
       endIcon?: ReactNode;
     }

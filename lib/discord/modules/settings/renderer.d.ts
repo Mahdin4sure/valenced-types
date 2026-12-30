@@ -1,2 +1,2 @@
-import { t as SettingListRenderer } from "../../../../renderer-BaxzUiNP.js";
+import { t as SettingListRenderer } from "../../../../renderer-2J6gIIZn.js";
 export { SettingListRenderer };
